@@ -1,0 +1,6 @@
+{
+  "name": "StudyBuddy AI",
+  "description": "Turn lecture notes or any college topic into a 5-point summary, interactive flip flashcards, and a graded 5-question quiz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
